@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Finalizer.css">
+</head>
+<body>
+    <main>
+        <form><fieldset>
+        <legend></legend>
+        <label for="name">이름</label>
+        <input type="text" id="name" placeholder="이름입력"/>
+        <label for="email" >이메일</label>
+        <div class="field">
+            <label for="email" >이메일</label>
+            <input type="email" id="email" value="abc@jnu" class="error">
+            <p class="msg">이메일 형식 오류</p>
+        </div>
+        <div class="field">
+            <label for="tel" id="tel">연락처</label>
+            <input type="tel" id="tel" class="error"/>
+            <p class="msg">연락처 형식 오류</p>
+        </div>
+      <div class="field">
+        <label>문의분야</label>
+        <!-- [미션 3] 여기에 div 콤보박스 작성 (.combo > .combo-btn + ul.combo-list) -->
+         <div class="combo">
+            <div class= "combo-btn">선택
+                <img src="arrow.svg" alt="">
+            </div>
+            <ul class="combo-list">
+                <li>항공</li>
+                <li>소프트웨어</li>
+                <li>하드웨어</li>
+            </ul>
+        </div>    
+        <article>
+        <h2> 오늘의 웹사이트 만족도는 어떠셨나요? </h2>
+        <label for="1">매우 불만족</label>
+        <input type="radio" id="1" name="satisfy"/>
+        <label for="2">불만족</label>
+        <input type="radio" id="2" name="satisfy"/>
+        <label for="3">보통</label>
+        <input type="radio" id="3" name="satisfy"/>
+        <label for="4">만족</label>
+        <input type="radio" id="4" name="satisfy"/>
+        <label for="5">매우 만족</label>
+        <input type="radio" id="5" name="satisfy"/>
+        </article>
+        
+        <br>
+        <label for="1"><h2>고객문의</h2></label>
+        <h3>첨부파일</h3><input type="file"/>
+        <textarea id="1"></textarea>
+        <select id="1">
+            <option value="a" selected>교육</option>
+            <option value="b">배송</option>
+            <option value="c">기타</option>
+        </select>
+        <button type="submit">제출</button>
+
+        <div class= "modal">
+        <div class="modal_box">
+            <button class="close">
+            <img src="close.svg" alt="">
+            </button>
+            <h2>제목</h2>
+            <p>내용</p>
+        </div>
+    </div>
+    </fieldset>
+</form>
+</main>
+    <footer></footer>
+    <script src="Finalizer.js"></script>
+</body>
+</html>
