@@ -33,8 +33,8 @@ AOS - 회사개요를 보여주기위함.
 
 
 다크웹 전환시 - 
-background- black
-line, txt: aquamarine 
+- background- black
+ - border line, txt: aquamarine 
 
 모달-
 메인페이지의 "문의하기"버튼을 누르고 문의하기 페이지로 넘어가기전 넘어갈지 여부를 메세지 띄우기
