@@ -12,34 +12,35 @@
 </head>
 <body>
     <main>
-        <form><fieldset>
-        <legend></legend>
+        <header>
+            <button class="theme-btn"></button>
+            <div class="header-right">
+                <button class="menu-btn">☰</button>
+                <nav class="gnb">
+              <ul>
+                <li> <a href="index.html">홈</a></li>
+                <li>메뉴</li>
+                <li>매장 안내</li>
+                <li><a href="contact.html">문의</a></li>
+              </ul>
+            </nav>
+          </div>
+        </header>
+        
+<form >
+            <fieldset>
+        <legend>문의 사이트</legend>
         <label for="name">이름</label>
-        <input type="text" id="name" placeholder="이름입력"/>
-        <label for="email" >이메일</label>
+        <input type="text" id="name" placeholder="이름입력" required/>
         <div class="field">
             <label for="email" >이메일</label>
-            <input type="email" id="email" value="abc@jnu" class="error">
-            <p class="msg">이메일 형식 오류</p>
+            <input type="email" id="email" placeholder="abc@jnu" required>
         </div>
         <div class="field">
-            <label for="tel" id="tel">연락처</label>
-            <input type="tel" id="tel" class="error"/>
-            <p class="msg">연락처 형식 오류</p>
+            <label for="tel">연락처</label>
+            <input type="tel" id="tel" required/>
+            
         </div>
-      <div class="field">
-        <label>문의분야</label>
-        <!-- [미션 3] 여기에 div 콤보박스 작성 (.combo > .combo-btn + ul.combo-list) -->
-         <div class="combo">
-            <div class= "combo-btn">선택
-                <img src="arrow.svg" alt="">
-            </div>
-            <ul class="combo-list">
-                <li>항공</li>
-                <li>소프트웨어</li>
-                <li>하드웨어</li>
-            </ul>
-        </div>    
         <article>
         <h2> 오늘의 웹사이트 만족도는 어떠셨나요? </h2>
         <label for="1">매우 불만족</label>
@@ -55,29 +56,38 @@
         </article>
         
         <br>
-        <label for="1"><h2>고객문의</h2></label>
+       <h2>고객문의</h2>
         <h3>첨부파일</h3><input type="file"/>
-        <textarea id="1"></textarea>
-        <select id="1">
+        <textarea id="inquery" required placeholder="문의내용 입력"></textarea>
+        <select id="category">
             <option value="a" selected>교육</option>
             <option value="b">배송</option>
             <option value="c">기타</option>
         </select>
         <button type="submit">제출</button>
 
-        <div class= "modal">
-        <div class="modal_box">
-            <button class="close">
-            <img src="close.svg" alt="">
+        <div class= "modal" id = "errorModal">
+            <div class="modal_box">
+            <button type="button" class="close" onclick="closeModal()">X
             </button>
-            <h2>제목</h2>
-            <p>내용</p>
+            <h2>입력오류</h2>
+            <p id = "modalMessage">필수 입력항목 - 전화번호, 이메일, 이름, 문의내용을 작성하여주세요.</p>
+            <button type="button" onclick="closeModal()">확인</button>
+        </div>
+    </div>
+    <div class= "modal" id = "successModal">
+        <div class="modal_box">
+            </button>
+            <h2>제출 완료</h2>
+            <p>제출이 완료되었습니다.</p>
+            <button type="button" onclick="goHome()">확인</button>
         </div>
     </div>
     </fieldset>
 </form>
 </main>
-    <footer></footer>
-    <script src="Finalizer.js"></script>
+    <footer>
+        <p>&copy; 2026 Finalizer Drone. All rights reserved.</p></footer>
+    <script src="script.js"></script>
 </body>
 </html>
