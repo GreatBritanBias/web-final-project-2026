@@ -101,7 +101,7 @@ HTML+CSS 반응형영역이란 디스플레이가 데스크탑-노트북-모바�
 ```
 다음과 같이 css, html이 주어져있을때.
 <body>안에는 위와같은 section html 태그가 주어져있을때,
-기본 클래스는 -  grid-template-columns: repeat(4, 1fr); 즉, 4행 4열 구성으로된 화면이라 주어졌을때. 
+기본 클래스는 -  grid-template-columns: repeat(4, 1fr); 즉, 4열 구성으로된 화면이라 주어졌을때. 
 @media-미디어쿼리 선언에 해당하며, screen-화면의 출력장치를 대상으로 함으로서, 
 제약조건, 즉, 괄호 안에있는 (max-width)를 기준으로 본다.
 이때에 태블릿 영역을 보았을때 -
