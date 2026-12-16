@@ -44,7 +44,7 @@ HTML+CSS 반응형영역이란 디스플레이가 데스크탑-노트북-모바�
     }
 
     /* [모바일] 미디어 쿼리 (중단점) 및 디자인 적용 */
-    @media screen and (max-width:767px){
+   @media screen and (max-width:767px){
       .card-list{
             display:grid;
             grid-template-columns: 1fr;
@@ -61,8 +61,14 @@ HTML+CSS 반응형영역이란 디스플레이가 데스크탑-노트북-모바�
       .menu{
         flex-direction: column;
       }
+      .menu-btn{
+        display:block;
+      }
       .gnb{
-        flex-direction: column;
+        display: none;
+      }
+      .gnb.open{
+        display: block;
       }
     }
 ```
