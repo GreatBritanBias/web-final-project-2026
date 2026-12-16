@@ -17,7 +17,10 @@
       border-bottom: 1px solid var(--border);
     }
     .header-right{
-      flex-direction: end;
+      display:flex;
+      align-items:center;
+      flex-direction: flex-end;
+      gap: 8px;
     }
     button{
         display:flex;
@@ -32,11 +35,11 @@
     :root{--bg:#fff;
              --card:#fff;
              --text:black;
-             --border:black;}
+             --border:aquamarine;}
        body.dark-mode{--bg:#000;
                       --card:#000; 
-                      --text:white;
-                      --border:white;
+                      --text:aquamarine;
+                      --border:aquamarine;
                       }
        .theme-btn{
         background-color: var(--bg);
@@ -49,7 +52,6 @@
     a { color: inherit; text-decoration: none; }
 
     .logo { font-size: 22px; font-weight: 700; }
-    .header-right { display: flex; align-items: center; gap: 8px; }
     .gnb { flex-basis: 100%; }
 
     .hero { padding: 64px 24px 32px; text-align: center; }
@@ -59,7 +61,7 @@
     ---------------------------------------------------- */
     .card-list {
       display: grid;
-      grid-template-columns: repeat(minmax(240px, 2,1fr));
+      grid-template-columns: repeat(3, minmax(240px, 2,1fr));
       gap: 16px;
       max-width: 960px;
       margin: 0 auto;
@@ -75,6 +77,21 @@
     .card p { opacity: 0.7; }
     /*카드 섹션*/
 
+
+/*AOS, 히스토리 섹션*/
+    .time-line{
+    display:flex;
+    flex-direction:column;
+    gap:70px;
+    max-width:800px;
+    margin:60px;
+    }
+    .history{
+      padding:20px 80px;
+      border-left:3px solid aquamarine;
+      min-height:200px
+    }
+    /**/
 
 
     /* ============================================================푸터 =============================================== */
