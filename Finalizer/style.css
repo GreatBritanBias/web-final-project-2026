@@ -61,7 +61,8 @@
 
     .logo { font-size: 22px; font-weight: 700; }
     .gnb { flex-basis: 100%; }
-
+    /*--------------------------------히어로 섹션
+    ---------------------------------------------------- */
     .hero { padding: 64px 24px 32px; text-align: center; }
     .hero h1 { font-size: 32px; margin-bottom: 12px; }
     .hero p { opacity: 0.7; }
@@ -175,13 +176,6 @@
         .modal.show{
           display: flex;
         }
-        .modal_box{
-            position: relative;
-            width: 90%;
-            max-width: 480px;
-            padding: 36px;
-            background-color: white;
-        }
          .modal-content{
           background:white;
           color:var(--border);
@@ -198,6 +192,13 @@
           margin:10px 15px;
           gap: 15px;
           cursor:pointer;
+        }
+        .modal_box{
+            position: relative;
+            width: 90%;
+            max-width: 480px;
+            padding: 36px;
+            background-color: white;
         }
         .close{
         position:absolute;
@@ -281,7 +282,34 @@
       .menu{
         flex-direction: column;
       }
+      .menu-btn{
+        display:block;
+      }
+      .gnb{
+        display: none;
+      }
+      .gnb.open{
+        display: block;
+      }
     }
+    /*페이드 업에 대한 함수 - 7주차와 동일.*/
+    @keyframes fadeUp {
+      from{transform:translateY(20px);
+      opacity:0;
+      }
+      to{transform:translateY(0px);
+      opacity:1;}
+    }
+
+    .card {
+      animation:1.2s backwards fadeUp;
+    }
+
+    .card:nth-child(1) {animation-delay:0.3s }
+    .card:nth-child(2) { animation-delay:0.6s}
+    .card:nth-child(3) {animation-delay:0.9s }
+
+
 
 
 
