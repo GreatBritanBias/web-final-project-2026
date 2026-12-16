@@ -4,26 +4,15 @@ AOS.init(
    once:true
    }
 );
-
-function emailCheck(email_address){     
-	email_regex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$/i;
-	if(!email_regex.test(email_address)){ 
-		return false; 
-	}else{
-		return true;
-	}
+const contactModal = document.querySelector("#contactModal");
+function openContactModal(){
+   contactModal.style.display="flex";
 }
-function validateEmail() {
-	var emailInput = document.getElementById('email');
-	var resultDiv = document.getElementById('result');
-
-	var email = emailInput.value;
-
-	if (emailCheck(email)) {
-		resultDiv.innerHTML = '유효한 이메일 주소입니다.';
-	} else {
-		resultDiv.innerHTML = '유효하지 않은 이메일 주소입니다.';
-	}
+function closeContactModal(){
+   contactModal.style.display="none";
+}
+function goContact(){
+   location.href="contact.html";
 }
 
     /*  햄버거 메뉴 JS
@@ -42,3 +31,47 @@ function validateEmail() {
        Darkmode.addEventListener('click',function(){
         body.classList.toggle('dark-mode');
        })
+
+    /*필수입력*/
+    const form = document.querySelector('form')
+    const email = document.querySelector('email');
+    const tel = document.querySelector('tel');
+    const inquiry = document.querySelector('inquery');
+
+    const errorModal = document.getElementById('errorModal');
+    const successModal=document.getElementById('successModal');
+    const modalMessage = document.getElementById('modalMessage');
+
+    
+function emailCheck(email_address){     
+	const email_regex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$/i;
+	return email_regex.test(email_address);
+}
+form.addEventListener('submit',function(event){
+   event.preventDefault();
+   alert("제출되었습니다");
+
+   if(email.value.trim()==""){
+      modalMessage.innerHTML="이메일 입력해주세요";
+      errorModal.style.display="flex";
+      return
+   }
+   if (!emailCheck(email.value)){
+      modalMessage.innerHTML="이메일 형식이 올바르지 않습니다";
+      errorModal.style.display="flex";
+      return;
+   }
+   if (inquiry.value.trim()===""){
+      modalMessage.innerHTML="문의내용을 입력해주세요";
+      errorModal.style.display="flex";
+      return;
+   }
+   successModal.style.display="flex"
+
+})
+function closeModal(){
+   errorModal.style.display="none";
+}
+function goHome(){
+   location.href="index.html";
+}
